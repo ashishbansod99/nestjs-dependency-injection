@@ -19,7 +19,6 @@ A NestJS API that demonstrates dependency injection, shared services, and commun
 ## Live API
 
 - [View products on Render](https://nestjs-dependency-injection-5ksk.onrender.com/products)
-- [GitHub source code](https://github.com/ashishbansod99/nestjs-dependency-injection)
 
 ## Run locally
 
